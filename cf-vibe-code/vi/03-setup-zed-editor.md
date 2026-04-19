@@ -1,8 +1,10 @@
-# 02 - Cài đặt và thiết lập Zed Editor
+# 03 - Cài đặt và thiết lập Zed Editor
 
 > **Dành cho:** Người mới, chưa có kinh nghiệm lập trình, sử dụng Windows
 > **Thời gian ước tính:** 20–30 phút
 > **Cập nhật:** 2026
+
+> 💡 **Lưu ý:** Để vibe coding hiệu quả nhất, hãy sử dụng **[Goose](02-setup-goose-copilot.md) làm công cụ chính**. Goose là AI agent tự động — có thể chạy lệnh, tạo/sửa nhiều file, và thực hiện các tác vụ phức tạp mà Zed AI không làm được. Zed Editor + Copilot vẫn rất hữu ích để xem code, gợi ý inline, và chat nhanh — nhưng Goose mới là "bộ não" chính cho workflow vibe code của bạn.
 
 ---
 
@@ -107,7 +109,7 @@ Khi mở Zed lần đầu tiên, bạn sẽ thấy giao diện khá đơn giản
 
 - Bạn cần có một **tài khoản GitHub** (miễn phí).
 - Bạn cần đã đăng ký **GitHub Copilot** (có gói miễn phí cho cá nhân).
-- Nếu chưa có, hãy xem **[Bài 03 - Tạo tài khoản GitHub](./03-github-account.md)** trước rồi quay lại đây.
+- Nếu chưa có, hãy xem **[Bài 04 - GitHub & Git](./04-github-git.md)** trước rồi quay lại đây.
 
 ### Bước 1: Mở Extensions trong Zed
 
@@ -474,4 +476,4 @@ Liệt kê các MCP tools có sẵn từ Cloudflare
 
 🎉 **Chúc mừng!** Bạn đã thiết lập xong Zed Editor với đầy đủ AI và MCP servers. Bây giờ bạn đã sẵn sàng cho "vibe coding" — viết ứng dụng bằng cách nói chuyện với AI!
 
-➡️ Tiếp theo: **[Bài 03 - Tạo tài khoản GitHub](./03-github-account.md)**
+➡️ Tiếp theo: **[Bài 04 - GitHub & Git](./04-github-git.md)**

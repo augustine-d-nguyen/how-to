@@ -46,12 +46,13 @@ Chào bạn! 👋 Đây là hướng dẫn **từng bước** dành cho người
 | # | Chủ đề | Mô tả |
 |---|--------|-------|
 | 1 | [Cài đặt WSL Ubuntu & công cụ](01-setup-wsl-ubuntu.md) | Cài WSL, Ubuntu, Bun, Wrangler trên Windows |
-| 2 | [Cài đặt Zed Editor, Copilot & MCP Servers](02-setup-zed-editor.md) | Thiết lập trình soạn thảo code và trợ lý AI |
-| 3 | [Tạo tài khoản GitHub & sử dụng Git](03-github-git.md) | Quản lý code với GitHub và các lệnh Git cơ bản |
-| 4 | [Tạo tài khoản Cloudflare miễn phí](04-cloudflare-account.md) | Đăng ký và cấu hình tài khoản Cloudflare |
-| 5 | [Khởi tạo dự án Astro + Svelte SSR](05-init-astro-project.md) | Tạo project web app đầu tiên của bạn |
-| 6 | [Cấu hình tự động deploy với GitHub Actions](06-github-actions-deploy.md) | Push code lên GitHub → tự động lên internet |
-| 7 | [Thêm D1 Database & KV Storage](07-d1-kv-bindings.md) | Lưu trữ dữ liệu với database và cache |
+| 2 | [Cài đặt Goose — Trợ lý AI tự động](02-setup-goose-copilot.md) | Cài đặt và cấu hình Goose AI agent với GitHub Copilot |
+| 3 | [Cài đặt Zed Editor, Copilot & MCP Servers](03-setup-zed-editor.md) | Thiết lập trình soạn thảo code và trợ lý AI |
+| 4 | [Tạo tài khoản GitHub & sử dụng Git](04-github-git.md) | Quản lý code với GitHub và các lệnh Git cơ bản |
+| 5 | [Tạo tài khoản Cloudflare miễn phí](05-cloudflare-account.md) | Đăng ký và cấu hình tài khoản Cloudflare |
+| 6 | [Khởi tạo dự án Astro + Svelte SSR](06-init-astro-project.md) | Tạo project web app đầu tiên của bạn |
+| 7 | [Cấu hình tự động deploy với GitHub Actions](07-github-actions-deploy.md) | Push code lên GitHub → tự động lên internet |
+| 8 | [Thêm D1 Database & KV Storage](08-d1-kv-bindings.md) | Lưu trữ dữ liệu với database và cache |
 
 ---
 

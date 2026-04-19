@@ -9,7 +9,7 @@
 Bạn cần hoàn thành các bước trước đó:
 
 - ✅ [Bước 1: Cài đặt WSL Ubuntu & công cụ](01-setup-wsl-ubuntu.md) — đã có Bun và Wrangler
-- ✅ [Bước 4: Tạo tài khoản Cloudflare](04-cloudflare-account.md) — đã đăng nhập Wrangler
+- ✅ [Bước 4: Tạo tài khoản Cloudflare](05-cloudflare-account.md) — đã đăng nhập Wrangler
 
 Kiểm tra nhanh bằng cách mở **WSL Ubuntu terminal** và chạy:
 
@@ -694,7 +694,7 @@ Mở trình duyệt và truy cập đường link hiện ra, ví dụ:
 https://my-web-app.your-subdomain.workers.dev
 ```
 
-> Thay `your-subdomain` bằng subdomain thực tế của tài khoản Cloudflare bạn (đã thiết lập ở [Bước 4](04-cloudflare-account.md)).
+> Thay `your-subdomain` bằng subdomain thực tế của tài khoản Cloudflare bạn (đã thiết lập ở [Bước 4](05-cloudflare-account.md)).
 
 **Xin chúc mừng!** 🎊 Web app đầu tiên của bạn đã lên internet, có thể truy cập từ bất kỳ đâu trên thế giới!
 
@@ -795,4 +795,4 @@ Giải thích cách Astro Islands architecture hoạt động, sử dụng conte
 
 Tuyệt vời! Bạn đã có một web app hoạt động trên internet. Ở bước tiếp theo, chúng ta sẽ thiết lập **tự động deploy** — mỗi khi bạn push code lên GitHub, trang web sẽ tự động cập nhật!
 
-👉 [**Bước 6: Cấu hình tự động deploy với GitHub Actions →**](06-github-actions-deploy.md)
+👉 [**Bước 6: Cấu hình tự động deploy với GitHub Actions →**](07-github-actions-deploy.md)

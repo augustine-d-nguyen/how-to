@@ -305,4 +305,4 @@ Bạn có thể copy các câu sau và paste vào GitHub Copilot Chat (trong VS 
 
 | ⬅️ Bước trước | Bước tiếp ➡️ |
 |:---:|:---:|
-| [03 - Cài đặt công cụ](03-install-tools.md) | [05 - Tạo dự án đầu tiên](05-first-project.md) |
+| [04 - GitHub & Git](04-github-git.md) | [06 - Khởi tạo dự án Astro](06-init-astro-project.md) |
