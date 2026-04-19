@@ -1,4 +1,4 @@
-# Bước 7: Thêm D1 Database & KV Storage
+# Bước 8: Thêm D1 Database & KV Storage
 
 > **Mục tiêu:** Sau bài này, bạn sẽ biết cách tạo cơ sở dữ liệu SQL (D1) và bộ nhớ Key-Value (KV) trên Cloudflare, kết nối chúng vào dự án Astro, và sử dụng trong code để lưu trữ dữ liệu thực tế.
 

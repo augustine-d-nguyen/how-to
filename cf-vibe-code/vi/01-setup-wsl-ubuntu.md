@@ -1,4 +1,4 @@
-# 01 – Cài đặt WSL Ubuntu & Công cụ phát triển trên Windows
+# Bước 1: Cài đặt WSL Ubuntu & Công cụ phát triển trên Windows
 
 > **Cập nhật:** 2026  
 > **Dành cho:** Người dùng Windows 11 chưa có kinh nghiệm lập trình  

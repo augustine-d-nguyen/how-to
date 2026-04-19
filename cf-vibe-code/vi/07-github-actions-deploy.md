@@ -1,4 +1,4 @@
-# Bước 6: Tự động Deploy khi Push Code (CI/CD)
+# Bước 7: Tự động Deploy khi Push Code (CI/CD)
 
 > **Mục tiêu:** Mỗi khi bạn thay đổi code và push lên GitHub, website sẽ **tự động** được cập nhật trên Cloudflare Workers — không cần chạy lệnh deploy thủ công nữa.
 
@@ -6,7 +6,7 @@
 
 ## Tổng quan
 
-Hiện tại, mỗi lần muốn cập nhật website, bạn phải chạy lệnh `npx wrangler deploy` bằng tay. Điều này bất tiện và dễ quên. Giải pháp là **tự động deploy** — mỗi khi bạn push code lên GitHub, hệ thống sẽ tự động build và deploy cho bạn.
+Hiện tại, mỗi lần muốn cập nhật website, bạn phải chạy lệnh `bunx wrangler deploy` bằng tay. Điều này bất tiện và dễ quên. Giải pháp là **tự động deploy** — mỗi khi bạn push code lên GitHub, hệ thống sẽ tự động build và deploy cho bạn.
 
 Có **2 cách** để làm điều này:
 
@@ -41,7 +41,7 @@ Có **2 cách** để làm điều này:
 Cloudflare có tính năng **Workers Builds** — cho phép bạn kết nối trực tiếp GitHub repo với Worker. Mỗi khi bạn push code, Cloudflare tự động:
 
 1. **Chạy lệnh build** (ví dụ: `bun run build`) — biên dịch code Astro thành file tĩnh
-2. **Chạy lệnh deploy** (mặc định: `npx wrangler deploy`) — đẩy lên Cloudflare Workers
+2. **Chạy lệnh deploy** (mặc định: `bunx wrangler deploy`) — đẩy lên Cloudflare Workers
 
 Bạn không cần cài đặt gì phức tạp — chỉ cần bấm vài nút trên giao diện web.
 
@@ -53,7 +53,7 @@ Trước tiên, bạn cần đưa code dự án lên GitHub. Nếu bạn chưa c
 
 #### a) Khởi tạo Git trong dự án (nếu chưa có)
 
-Mở **Terminal** trong VS Code (hoặc Cursor) và chạy:
+Mở **Terminal** trong Zed và chạy:
 
 ```bash
 cd ~/my-web-app
@@ -174,7 +174,7 @@ Nếu đây là lần đầu bạn dùng Git với GitHub, hệ thống có th�
    | Mục | Giá trị | Giải thích |
    |---|---|---|
    | **Build command** | `bun run build` | Lệnh để biên dịch code Astro |
-   | **Deploy command** | `npx wrangler deploy` | Lệnh để deploy lên Workers (mặc định) |
+   | **Deploy command** | `bunx wrangler deploy` | Lệnh để deploy lên Workers (mặc định) |
    | **Root directory** | `/` (hoặc để trống) | Thư mục gốc của dự án |
 
    > 💡 Nếu dự án dùng `npm` thay vì `bun`, hãy đổi Build command thành `npm run build`.
@@ -251,7 +251,7 @@ git push -u origin test-feature
 
 Vào Cloudflare Dashboard → Deployments → bạn sẽ thấy build mới với trạng thái **"Preview"** và một đường link để xem trước.
 
-> 💡 Với nhánh không phải `main`, Cloudflare dùng lệnh `npx wrangler versions upload` thay vì `npx wrangler deploy`, tạo ra phiên bản xem trước mà không ảnh hưởng production.
+> 💡 Với nhánh không phải `main`, Cloudflare dùng lệnh `bunx wrangler versions upload` thay vì `bunx wrangler deploy`, tạo ra phiên bản xem trước mà không ảnh hưởng production.
 
 Quay lại nhánh `main` khi xong:
 
@@ -307,7 +307,7 @@ Cách lấy Account ID:
 **Cách 1:** Chạy lệnh trong Terminal:
 
 ```bash
-npx wrangler whoami
+bunx wrangler whoami
 ```
 
 Kết quả sẽ hiển thị Account ID của bạn. Ví dụ:
@@ -381,7 +381,7 @@ mkdir -p .github/workflows
 
 #### b) Tạo file workflow
 
-Tạo file `.github/workflows/deploy.yml` với nội dung sau. Bạn có thể dùng VS Code / Cursor để tạo file, hoặc chạy lệnh:
+Tạo file `.github/workflows/deploy.yml` với nội dung sau. Bạn có thể dùng Zed để tạo file, hoặc chạy lệnh:
 
 ```yaml
 name: Deploy to Cloudflare Workers
@@ -490,7 +490,7 @@ Mở website của bạn (ví dụ: `https://my-web-app.your-subdomain.workers.d
 Sau khi đã cài đặt xong một trong hai phương pháp, quy trình hàng ngày của bạn cực kỳ đơn giản:
 
 ```
-1. Mở code trong VS Code / Cursor
+1. Mở code trong Zed
 2. Chỉnh sửa code (thêm trang mới, sửa nội dung, v.v.)
 3. Mở Terminal, chạy 3 lệnh:
 

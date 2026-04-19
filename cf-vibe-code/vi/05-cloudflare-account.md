@@ -1,4 +1,4 @@
-# Bước 4: Tạo tài khoản Cloudflare miễn phí
+# Bước 5: Tạo tài khoản Cloudflare miễn phí
 
 > **Mục tiêu:** Tạo tài khoản Cloudflare, kích hoạt Workers & Pages, và đăng nhập Wrangler CLI từ terminal.
 

@@ -1,4 +1,4 @@
-# Bước 5: Khởi tạo dự án Astro + Svelte SSR trên Cloudflare Workers
+# Bước 6: Khởi tạo dự án Astro + Svelte SSR trên Cloudflare Workers
 
 > **Mục tiêu:** Tạo một web app hoàn chỉnh với Astro + Svelte, chạy Server-Side Rendering (SSR) trên Cloudflare Workers — từ khởi tạo project đến deploy lên internet.
 

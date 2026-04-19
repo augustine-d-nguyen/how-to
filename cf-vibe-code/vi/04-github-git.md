@@ -1,4 +1,4 @@
-# 📦 Bài 3: GitHub & Git — Quản lý mã nguồn cho người mới bắt đầu
+# Bước 4: GitHub & Git — Quản lý mã nguồn cho người mới bắt đầu
 
 > **Mục tiêu:** Sau bài này, bạn sẽ có tài khoản GitHub, biết kết nối an toàn từ máy tính đến GitHub, và sử dụng được các lệnh Git cơ bản để quản lý code của mình.
 

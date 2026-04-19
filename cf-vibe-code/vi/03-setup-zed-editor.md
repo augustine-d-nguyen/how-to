@@ -1,4 +1,4 @@
-# 03 - Cài đặt và thiết lập Zed Editor
+# Bước 3: Cài đặt và thiết lập Zed Editor
 
 > **Dành cho:** Người mới, chưa có kinh nghiệm lập trình, sử dụng Windows
 > **Thời gian ước tính:** 20–30 phút
